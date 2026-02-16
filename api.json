@@ -4,47 +4,171 @@
     "version": "61518cb5"
   },
   "products": [
-    {"id": "prod-61518cb5-001", "name": "Premium Item 1", "category": "home", "price": 179.43, "stock": 118, "rating": 4.7},
-    {"id": "prod-61518cb5-002", "name": "Pro Item 2", "category": "books", "price": 302.3, "stock": 157, "rating": 4.7},
-    {"id": "prod-61518cb5-003", "name": "Basic Item 3", "category": "home", "price": 228.75, "stock": 179, "rating": 1.3},
-    {"id": "prod-61518cb5-004", "name": "Standard Item 4", "category": "clothing", "price": 194.55, "stock": 19, "rating": 4.2},
-    {"id": "prod-61518cb5-005", "name": "Standard Item 5", "category": "electronics", "price": 227.81, "stock": 33, "rating": 4.9},
-    {"id": "prod-61518cb5-006", "name": "Standard Item 6", "category": "clothing", "price": 145.17, "stock": 117, "rating": 4.3},
-    {"id": "prod-61518cb5-007", "name": "Pro Item 7", "category": "books", "price": 332.59, "stock": 92, "rating": 1},
-    {"id": "prod-61518cb5-008", "name": "Standard Item 8", "category": "electronics", "price": 97.78, "stock": 61, "rating": 1.8},
-    {"id": "prod-61518cb5-009", "name": "Pro Item 9", "category": "electronics", "price": 199.43, "stock": 96, "rating": 1.9},
-    {"id": "prod-61518cb5-010", "name": "Standard Item 10", "category": "books", "price": 349.61, "stock": 50, "rating": 4.6},
-    {"id": "prod-61518cb5-011", "name": "Pro Item 11", "category": "books", "price": 313.94, "stock": 196, "rating": 1.1},
-    {"id": "prod-61518cb5-012", "name": "Basic Item 12", "category": "electronics", "price": 175.91, "stock": 5, "rating": 1.8},
-    {"id": "prod-61518cb5-013", "name": "Pro Item 13", "category": "home", "price": 172.89, "stock": 169, "rating": 4.9},
-    {"id": "prod-61518cb5-014", "name": "Premium Item 14", "category": "clothing", "price": 258.37, "stock": 101, "rating": 4.6},
-    {"id": "prod-61518cb5-015", "name": "Premium Item 15", "category": "home", "price": 342.67, "stock": 149, "rating": 1.9},
-    {"id": "prod-61518cb5-016", "name": "Standard Item 16", "category": "sports", "price": 103.02, "stock": 160, "rating": 4.7},
-    {"id": "prod-61518cb5-017", "name": "Elite Item 17", "category": "sports", "price": 293.14, "stock": 32, "rating": 3.3},
-    {"id": "prod-61518cb5-018", "name": "Elite Item 18", "category": "clothing", "price": 242.91, "stock": 199, "rating": 3.1},
-    {"id": "prod-61518cb5-019", "name": "Basic Item 19", "category": "electronics", "price": 390.56, "stock": 35, "rating": 1.8},
-    {"id": "prod-61518cb5-020", "name": "Pro Item 20", "category": "books", "price": 64.38, "stock": 47, "rating": 2.2}
+    {
+      "id": "prod-61518cb5-001",
+      "name": "Premium Item 1",
+      "category": "home",
+      "price": 179.43,
+      "stock": 118,
+      "rating": 4.7
+    },
+    {
+      "id": "prod-61518cb5-002",
+      "name": "Pro Item 2",
+      "category": "books",
+      "price": 302.3,
+      "stock": 157,
+      "rating": 4.7
+    },
+    {
+      "id": "prod-61518cb5-003",
+      "name": "Basic Item 3",
+      "category": "home",
+      "price": 228.75,
+      "stock": 179,
+      "rating": 1.3
+    },
+    {
+      "id": "prod-61518cb5-004",
+      "name": "Standard Item 4",
+      "category": "clothing",
+      "price": 194.55,
+      "stock": 19,
+      "rating": 4.2
+    },
+    {
+      "id": "prod-61518cb5-005",
+      "name": "Standard Item 5",
+      "category": "electronics",
+      "price": 227.81,
+      "stock": 33,
+      "rating": 4.9
+    },
+    {
+      "id": "prod-61518cb5-006",
+      "name": "Standard Item 6",
+      "category": "clothing",
+      "price": 145.17,
+      "stock": 117,
+      "rating": 4.3
+    },
+    {
+      "id": "prod-61518cb5-007",
+      "name": "Pro Item 7",
+      "category": "books",
+      "price": 332.59,
+      "stock": 92,
+      "rating": 1
+    },
+    {
+      "id": "prod-61518cb5-008",
+      "name": "Standard Item 8",
+      "category": "electronics",
+      "price": 97.78,
+      "stock": 61,
+      "rating": 1.8
+    },
+    {
+      "id": "prod-61518cb5-009",
+      "name": "Pro Item 9",
+      "category": "electronics",
+      "price": 199.43,
+      "stock": 96,
+      "rating": 1.9
+    },
+    {
+      "id": "prod-61518cb5-010",
+      "name": "Standard Item 10",
+      "category": "books",
+      "price": 349.61,
+      "stock": 50,
+      "rating": 4.6
+    },
+    {
+      "id": "prod-61518cb5-011",
+      "name": "Pro Item 11",
+      "category": "books",
+      "price": 313.94,
+      "stock": 196,
+      "rating": 1.1
+    },
+    {
+      "id": "prod-61518cb5-012",
+      "name": "Basic Item 12",
+      "category": "electronics",
+      "price": 175.91,
+      "stock": 5,
+      "rating": 1.8
+    },
+    {
+      "id": "prod-61518cb5-013",
+      "name": "Pro Item 13",
+      "category": "home",
+      "price": 172.89,
+      "stock": 169,
+      "rating": 4.9
+    },
+    {
+      "id": "prod-61518cb5-014",
+      "name": "Premium Item 14",
+      "category": "clothing",
+      "price": 258.37,
+      "stock": 101,
+      "rating": 4.6
+    },
+    {
+      "id": "prod-61518cb5-015",
+      "name": "Premium Item 15",
+      "category": "home",
+      "price": 342.67,
+      "stock": 149,
+      "rating": 1.9
+    },
+    {
+      "id": "prod-61518cb5-016",
+      "name": "Standard Item 16",
+      "category": "sports",
+      "price": 103.02,
+      "stock": 160,
+      "rating": 4.7
+    },
+    {
+      "id": "prod-61518cb5-017",
+      "name": "Elite Item 17",
+      "category": "sports",
+      "price": 293.14,
+      "stock": 32,
+      "rating": 3.3
+    },
+    {
+      "id": "prod-61518cb5-018",
+      "name": "Elite Item 18",
+      "category": "clothing",
+      "price": 242.91,
+      "stock": 199,
+      "rating": 3.1
+    },
+    {
+      "id": "prod-61518cb5-019",
+      "name": "Basic Item 19",
+      "category": "electronics",
+      "price": 390.56,
+      "stock": 35,
+      "rating": 1.8
+    },
+    {
+      "id": "prod-61518cb5-020",
+      "name": "Pro Item 20",
+      "category": "books",
+      "price": 64.38,
+      "stock": 47,
+      "rating": 2.2
+    }
   ],
   "aggregations": {
     "sports": {
       "count": 2,
       "inventoryValue": 25863.68
-    },
-    "electronics": {
-      "count": 5,
-      "inventoryValue": 47176.74
-    },
-    "home": {
-      "count": 4,
-      "inventoryValue": 140549.59
-    },
-    "books": {
-      "count": 5,
-      "inventoryValue": 153982.98
-    },
-    "clothing": {
-      "count": 4,
-      "inventoryValue": 110004.12
     }
   }
 }
